@@ -1,0 +1,424 @@
+{
+  "disk_sha256": "6b8867b4cfa3eccff5d0438d24639ca478c007d987a301c6b5ae65956bb76c6f",
+  "rebuild_sha256": "6b8867b4cfa3eccff5d0438d24639ca478c007d987a301c6b5ae65956bb76c6f",
+  "basis": "KEGS 1.33 with 2 MiB. The 8 and 14 MHz settings use standard Super Hi-Res. The 48 MHz setting uses a 60 Hz HDMI register model. The stock test uses the KEGS stock-speed setting. Timings are measured in the emulator.",
+  "runs": {
+    "018-3-absent": {
+      "first_gameplay_tick": 145,
+      "last_gameplay_tick": 500,
+      "logic_ticks_per_second": 6.953280572460041,
+      "draws_per_second": 1.801976937088236,
+      "mean_draw_ms": 251.27208711307466,
+      "worst_update_gap_ms": 1307.2087180826693,
+      "p95_update_gap_ms": 330.1033073225991,
+      "hdmi_audit": {
+        "passed": true,
+        "flips_checked": 0,
+        "pixel_mismatch_bytes": 0,
+        "metadata_mismatch_bytes": 0,
+        "displayed_page_writes": 0,
+        "copied_pixel_bytes": 0
+      },
+      "standard_audit": null
+    },
+    "018-8-absent": {
+      "first_gameplay_tick": 145,
+      "last_gameplay_tick": 500,
+      "logic_ticks_per_second": 19.15706273312461,
+      "draws_per_second": 4.9646472435139835,
+      "mean_draw_ms": 87.94793146740199,
+      "worst_update_gap_ms": 445.9392378726258,
+      "p95_update_gap_ms": 122.86200534511417,
+      "hdmi_audit": {
+        "passed": true,
+        "flips_checked": 0,
+        "pixel_mismatch_bytes": 0,
+        "metadata_mismatch_bytes": 0,
+        "displayed_page_writes": 0,
+        "copied_pixel_bytes": 0
+      },
+      "standard_audit": {
+        "frames": 262,
+        "mismatch_bytes": 0
+      }
+    },
+    "018-14-absent": {
+      "first_gameplay_tick": 145,
+      "last_gameplay_tick": 1200,
+      "logic_ticks_per_second": 25.760320143249906,
+      "draws_per_second": 6.543853837337417,
+      "mean_draw_ms": 52.384425696616525,
+      "worst_update_gap_ms": 279.28013627000496,
+      "p95_update_gap_ms": 77.23130191044325,
+      "hdmi_audit": {
+        "passed": true,
+        "flips_checked": 0,
+        "pixel_mismatch_bytes": 0,
+        "metadata_mismatch_bytes": 0,
+        "displayed_page_writes": 0,
+        "copied_pixel_bytes": 0
+      },
+      "standard_audit": null
+    },
+    "018-48-modeled": {
+      "first_gameplay_tick": 145,
+      "last_gameplay_tick": 2000,
+      "logic_ticks_per_second": 59.96632698273911,
+      "draws_per_second": 15.161297765447246,
+      "mean_draw_ms": 12.680894544224635,
+      "worst_update_gap_ms": 81.76901726981411,
+      "p95_update_gap_ms": 30.526512835002073,
+      "hdmi_audit": {
+        "passed": true,
+        "flips_checked": 646,
+        "pixel_mismatch_bytes": 0,
+        "metadata_mismatch_bytes": 0,
+        "displayed_page_writes": 0,
+        "copied_pixel_bytes": 11301861
+      },
+      "standard_audit": {
+        "frames": 0,
+        "mismatch_bytes": 0
+      }
+    },
+    "pass1-3-absent": {
+      "first_gameplay_tick": 145,
+      "last_gameplay_tick": 500,
+      "logic_ticks_per_second": 6.862462721024831,
+      "draws_per_second": 1.7784410431951674,
+      "mean_draw_ms": 258.7801557576004,
+      "worst_update_gap_ms": 1173.607449249297,
+      "p95_update_gap_ms": 338.24747949231084,
+      "hdmi_audit": {
+        "passed": true,
+        "flips_checked": 0,
+        "pixel_mismatch_bytes": 0,
+        "metadata_mismatch_bytes": 0,
+        "displayed_page_writes": 0,
+        "copied_pixel_bytes": 0
+      },
+      "standard_audit": null
+    },
+    "pass1-14-absent": {
+      "first_gameplay_tick": 145,
+      "last_gameplay_tick": 1200,
+      "logic_ticks_per_second": 25.469724309440906,
+      "draws_per_second": 6.470034232161292,
+      "mean_draw_ms": 53.88574771382142,
+      "worst_update_gap_ms": 245.88422873255152,
+      "p95_update_gap_ms": 78.85602065155528,
+      "hdmi_audit": {
+        "passed": true,
+        "flips_checked": 0,
+        "pixel_mismatch_bytes": 0,
+        "metadata_mismatch_bytes": 0,
+        "displayed_page_writes": 0,
+        "copied_pixel_bytes": 0
+      },
+      "standard_audit": null
+    },
+    "pass1-48-modeled": {
+      "first_gameplay_tick": 145,
+      "last_gameplay_tick": 2000,
+      "logic_ticks_per_second": 59.966309886246115,
+      "draws_per_second": 15.161293442937698,
+      "mean_draw_ms": 12.688623988877861,
+      "worst_update_gap_ms": 81.76901726981411,
+      "p95_update_gap_ms": 30.53631210364569,
+      "hdmi_audit": {
+        "passed": true,
+        "flips_checked": 646,
+        "pixel_mismatch_bytes": 0,
+        "metadata_mismatch_bytes": 0,
+        "displayed_page_writes": 0,
+        "copied_pixel_bytes": 11301861
+      },
+      "standard_audit": {
+        "frames": 0,
+        "mismatch_bytes": 0
+      }
+    },
+    "pass2-3-absent": {
+      "first_gameplay_tick": 145,
+      "last_gameplay_tick": 500,
+      "logic_ticks_per_second": 8.116050227365132,
+      "draws_per_second": 2.103314425119978,
+      "mean_draw_ms": 201.2547744778674,
+      "worst_update_gap_ms": 1095.1535245616192,
+      "p95_update_gap_ms": 279.0257055475206,
+      "hdmi_audit": {
+        "passed": true,
+        "flips_checked": 0,
+        "pixel_mismatch_bytes": 0,
+        "metadata_mismatch_bytes": 0,
+        "displayed_page_writes": 0,
+        "copied_pixel_bytes": 0
+      },
+      "standard_audit": {
+        "frames": 261,
+        "mismatch_bytes": 0
+      }
+    },
+    "pass2-14-absent": {
+      "first_gameplay_tick": 145,
+      "last_gameplay_tick": 1200,
+      "logic_ticks_per_second": 29.38886460133444,
+      "draws_per_second": 7.465607311049886,
+      "mean_draw_ms": 42.73926956440722,
+      "worst_update_gap_ms": 230.19559963411754,
+      "p95_update_gap_ms": 66.92736216951448,
+      "hdmi_audit": {
+        "passed": true,
+        "flips_checked": 0,
+        "pixel_mismatch_bytes": 0,
+        "metadata_mismatch_bytes": 0,
+        "displayed_page_writes": 0,
+        "copied_pixel_bytes": 0
+      },
+      "standard_audit": {
+        "frames": 441,
+        "mismatch_bytes": 0
+      }
+    },
+    "pass2-48-modeled": {
+      "first_gameplay_tick": 145,
+      "last_gameplay_tick": 2000,
+      "logic_ticks_per_second": 59.96634985720946,
+      "draws_per_second": 15.1613035488039,
+      "mean_draw_ms": 12.674443819001553,
+      "worst_update_gap_ms": 81.76607748922103,
+      "p95_update_gap_ms": 30.52251148690926,
+      "hdmi_audit": {
+        "passed": true,
+        "flips_checked": 646,
+        "pixel_mismatch_bytes": 0,
+        "metadata_mismatch_bytes": 0,
+        "displayed_page_writes": 0,
+        "copied_pixel_bytes": 11301861
+      },
+      "standard_audit": {
+        "frames": 0,
+        "mismatch_bytes": 0
+      }
+    },
+    "019-3-absent": {
+      "first_gameplay_tick": 145,
+      "last_gameplay_tick": 500,
+      "logic_ticks_per_second": 8.134577165914687,
+      "draws_per_second": 2.108115772575074,
+      "mean_draw_ms": 201.59950532750042,
+      "worst_update_gap_ms": 1089.9118957641474,
+      "p95_update_gap_ms": 279.7351725973186,
+      "hdmi_audit": {
+        "passed": true,
+        "flips_checked": 0,
+        "pixel_mismatch_bytes": 0,
+        "metadata_mismatch_bytes": 0,
+        "displayed_page_writes": 0,
+        "copied_pixel_bytes": 0
+      },
+      "standard_audit": {
+        "frames": 261,
+        "mismatch_bytes": 0
+      },
+      "compared_gameplay_ticks": 500
+    },
+    "019-8-absent": {
+      "first_gameplay_tick": 145,
+      "last_gameplay_tick": 500,
+      "logic_ticks_per_second": 21.85652164320931,
+      "draws_per_second": 5.664225327254243,
+      "mean_draw_ms": 70.56167227602694,
+      "worst_update_gap_ms": 383.2827141653262,
+      "p95_update_gap_ms": 106.51094568637156,
+      "hdmi_audit": {
+        "passed": true,
+        "flips_checked": 0,
+        "pixel_mismatch_bytes": 0,
+        "metadata_mismatch_bytes": 0,
+        "displayed_page_writes": 0,
+        "copied_pixel_bytes": 0
+      },
+      "standard_audit": {
+        "frames": 262,
+        "mismatch_bytes": 0
+      },
+      "compared_gameplay_ticks": 500
+    },
+    "019-14-absent": {
+      "first_gameplay_tick": 145,
+      "last_gameplay_tick": 1200,
+      "logic_ticks_per_second": 29.471063036528182,
+      "draws_per_second": 7.486488050985358,
+      "mean_draw_ms": 42.6356270641379,
+      "worst_update_gap_ms": 229.1196399370482,
+      "p95_update_gap_ms": 66.63022277846004,
+      "hdmi_audit": {
+        "passed": true,
+        "flips_checked": 0,
+        "pixel_mismatch_bytes": 0,
+        "metadata_mismatch_bytes": 0,
+        "displayed_page_writes": 0,
+        "copied_pixel_bytes": 0
+      },
+      "standard_audit": {
+        "frames": 441,
+        "mismatch_bytes": 0
+      },
+      "compared_gameplay_ticks": 1200
+    },
+    "019-48-modeled": {
+      "first_gameplay_tick": 145,
+      "last_gameplay_tick": 2000,
+      "logic_ticks_per_second": 59.966172519317624,
+      "draws_per_second": 15.161258712431248,
+      "mean_draw_ms": 12.636367596251318,
+      "worst_update_gap_ms": 81.35842791364648,
+      "p95_update_gap_ms": 30.514505456316726,
+      "hdmi_audit": {
+        "passed": true,
+        "flips_checked": 646,
+        "pixel_mismatch_bytes": 0,
+        "metadata_mismatch_bytes": 0,
+        "displayed_page_writes": 0,
+        "copied_pixel_bytes": 11301861
+      },
+      "standard_audit": {
+        "frames": 0,
+        "mismatch_bytes": 0
+      },
+      "compared_gameplay_ticks": 2000,
+      "all_modeled_frames_byte_exact_with_018": true
+    }
+  },
+  "sampler": {
+    "3": {
+      "recorded_ticks": 33,
+      "started_indices": [
+        0
+      ],
+      "returned_to_title": true
+    },
+    "14": {
+      "recorded_ticks": 1317,
+      "started_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "returned_to_title": true
+    }
+  },
+  "campaigns": {
+    "regular": {
+      "gameplay_ticks": 51612,
+      "ending_waits": 2683,
+      "final_hold_frames": 120,
+      "hdmi_audit": {
+        "passed": true,
+        "flips_checked": 17036,
+        "pixel_mismatch_bytes": 0,
+        "metadata_mismatch_bytes": 0,
+        "displayed_page_writes": 0,
+        "copied_pixel_bytes": 316158866,
+        "copy_ownership_errors": 0,
+        "word_copy_stores": 46816000
+      }
+    },
+    "good": {
+      "gameplay_ticks": 57018,
+      "ending_waits": 6864,
+      "final_hold_frames": 120,
+      "hdmi_audit": {
+        "passed": true,
+        "flips_checked": 21247,
+        "pixel_mismatch_bytes": 0,
+        "metadata_mismatch_bytes": 0,
+        "displayed_page_writes": 0,
+        "copied_pixel_bytes": 416966547,
+        "copy_ownership_errors": 0,
+        "word_copy_stores": 84576000
+      }
+    }
+  },
+  "native_checks": {
+    "audio_service": {
+      "passed": true,
+      "native_calls": 16416,
+      "checks": 8431146,
+      "clock_pairs": 16384,
+      "CPU_width_combinations": 4,
+      "caller_DBR": [
+        2,
+        14
+      ],
+      "caller_DP": [
+        2048,
+        3072
+      ],
+      "host_bus_scratch_preserved": true
+    },
+    "game_damage": {
+      "passed": true,
+      "native_calls": 613,
+      "checks": 2984455,
+      "single_row_cases": 544,
+      "mixed_cases": 64
+    },
+    "meter": {
+      "passed": true,
+      "native_calls": 33596,
+      "checks": 7499393,
+      "clock_phase_pairs": 16384,
+      "paint_cases": 16,
+      "byte_clock_reads": 33331,
+      "independent_pixel_oracle": true,
+      "full_ABI": true,
+      "max_dfcycles_65536": [
+        166530,
+        6693960,
+        93531165,
+        156975
+      ],
+      "assembled_harness_bytes": 3299
+    },
+    "sprites": {
+      "passed": true,
+      "fixtures": 32
+    }
+  },
+  "standard_stage_transition": {
+    "stage2_first_tick": 2934,
+    "audit": {
+      "frames": 1280,
+      "mismatch_bytes": 0
+    }
+  },
+  "cartridge_and_audio_payloads_match_018": [
+    "title-bank.bin",
+    "packed-chr.bin",
+    "map-bank.bin",
+    "fixed-bank.bin",
+    "prg.bin",
+    "doc-periods.bin",
+    "doc-apu-waves.bin",
+    "doc-dmc-index.bin",
+    "doc-dmc-waves.bin"
+  ],
+  "regenerated_translations_build_sha256": "6b8867b4cfa3eccff5d0438d24639ca478c007d987a301c6b5ae65956bb76c6f"
+}
